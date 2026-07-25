@@ -21,3 +21,8 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# mlflow
+mlruns/
+mlflow.db
+models/
